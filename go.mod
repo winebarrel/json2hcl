@@ -3,9 +3,9 @@ module github.com/winebarrel/json2hcl
 go 1.25.0
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/stretchr/testify v1.12.1
-	github.com/zclconf/go-cty v1.20.0
+	github.com/zclconf/go-cty v1.20.1
 )
 
 require (
